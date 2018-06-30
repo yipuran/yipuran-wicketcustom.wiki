@@ -1,5 +1,6 @@
 
 ---
+##### [DropDownChoice IChoiceRenderer を簡潔に](dropchoice)
 ##### [URLパラメータ整理（パラメータ隠蔽、ページバージョン番号）](urlnoparam)
 ##### [認証済ページアクセス制限](authpage)
 ##### [ステートレスページでAJAX-Behavior](stateless)
