@@ -35,3 +35,13 @@ queue(new Button("send").add(AjaxFormSubmitBehavior.onSubmit("click", SerialAndT
    t.add(response);
 }))));
 ```
+### ClickLink  ：Link onClick を簡潔に記述するための SerializableConsumer
+#### org.yipuran.wicketcustom.ClickLink&lt;T&gt;
+```html
+<a wicket:id="back" href="#">To HomePage</a>
+```
+Java code
+```java
+queue(ClickLink.bind("back", id->setResponsePage(HomePage.class)));
+```
+id is wicket component ID
