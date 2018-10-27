@@ -27,7 +27,7 @@ queue(new AjaxLink<Void>("exceldownload"){
 AjaxFormSubmitBehavior.onSubmit 等、例外捕捉するシリアライズな Consumerを必要とするケースで使用する。
 
 ```java
-queue(new Button("send").add(AjaxFormSubmitBehavior.onSubmit("click", SerialAndThrowableConsumer.of(t->{
+queue(new Button("send").add(AjaxFormSubmitBehavior.onSubmit("click", SerialThrowableConsumer.of(t->{
    // t = AjaxRequestTarget
    label.setDefaultModelObject(infield.getValue());
    t.add(response);
